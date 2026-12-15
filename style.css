@@ -1,0 +1,155 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #333;
+    color: #222;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* Main page */
+
+.container {
+    background-color: #fafafa;
+    min-height: 100vh;
+    width: 100%;
+    padding: 60px 40px;
+    position: relative;
+    z-index: 1;
+    transform-origin: top left;
+    transition: transform 0.5s ease;
+}
+
+.container.show-nav {
+    transform: rotate(-17deg);
+}
+
+/* Navigation button */
+
+.menu-toggle {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 80px;
+    height: 80px;
+    border: none;
+    border-radius: 0 0 100% 0;
+    background-color: #ff7979;
+    color: white;
+    font-size: 28px;
+    padding: 0 20px 20px 0;
+    cursor: pointer;
+    z-index: 10;
+}
+
+/* Article content */
+
+.content {
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+.content h1 {
+    font-size: 36px;
+    margin-bottom: 5px;
+}
+
+.content small {
+    color: #777;
+    font-style: italic;
+}
+
+.content p {
+    line-height: 1.8;
+    color: #444;
+}
+
+.content img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.content section {
+    margin-bottom: 30px;
+}
+
+/* Navigation menu */
+
+nav {
+    position: fixed;
+    bottom: 30px;
+    left: 0;
+    z-index: 2;
+    background-color: #333;
+    padding: 10px 20px;
+    border-radius: 0 8px 8px 0;
+    visibility: hidden;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    margin: 25px 0;
+    transform: translateX(-150%);
+    transition: transform 0.4s ease;
+}
+
+nav ul li:nth-child(2) {
+    margin-left: 15px;
+}
+
+nav ul li:nth-child(3) {
+    margin-left: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #ff7979;
+}
+
+.container.show-nav + nav {
+    visibility: visible;
+}
+
+.container.show-nav + nav li {
+    transform: translateX(0);
+}
+
+/* Responsive design */
+
+@media (max-width: 480px) {
+    .container {
+        padding: 60px 20px 30px;
+    }
+
+    .content h1 {
+        font-size: 28px;
+    }
+
+    .container.show-nav {
+        transform: rotate(-12deg);
+    }
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .container,
+    nav ul li {
+        transition: none;
+    }
+}
