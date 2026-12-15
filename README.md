@@ -2,6 +2,10 @@
 
 An interactive rotating navigation interface built with HTML, CSS, and Vanilla JavaScript as part of my 30 Days Mini Projects Challenge.
 
+## Live Demo
+
+[View Live Demo](https://renz100x.github.io/day-03-rotating-navigation/)
+
 ## Features
 
 - Interactive rotating page animation
