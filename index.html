@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rotating Navigation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Open navigation"
+        aria-expanded="false"
+        aria-controls="navigation">
+        ☰
+    </button>
+
+    <main class="container" id="container">
+
+        <article class="content">
+
+            <section id="home">
+                <h1>Amazing Article</h1>
+                <small>30 Days Mini Projects Challenge</small>
+
+                <p>
+                    Web development is the process of creating
+                    interactive and responsive websites using
+                    modern technologies. With HTML, CSS, and
+                    JavaScript, developers can build engaging
+                    experiences for users.
+                </p>
+            </section>
+
+            <section id="about">
+                <h2>Explore the World</h2>
+
+                <img
+                    src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1200"
+                    alt="Beautiful mountain landscape">
+
+                <p>
+                    Learning through mini projects is a great
+                    way to improve programming skills and
+                    understand how real applications work.
+                </p>
+            </section>
+
+            <section id="contact">
+                <h2>Contact</h2>
+                <p>Explore more of my projects on GitHub.</p>
+
+                <a href="https://github.com/Renz100x">
+                    My GitHub Profile
+                </a>
+            </section>
+
+        </article>
+
+    </main>
+
+    <nav id="navigation">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
